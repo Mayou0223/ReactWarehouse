@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ReactWarehouse/static/css/main.f3683418.css",
+    "main.js": "/ReactWarehouse/static/js/main.2e927733.js",
+    "index.html": "/ReactWarehouse/index.html",
+    "main.f3683418.css.map": "/ReactWarehouse/static/css/main.f3683418.css.map",
+    "main.2e927733.js.map": "/ReactWarehouse/static/js/main.2e927733.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f3683418.css",
+    "static/js/main.2e927733.js"
+  ]
+}
